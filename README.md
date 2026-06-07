@@ -1,0 +1,1 @@
+Task 1 of the CodSoft Web Development Internship – A personal portfolio website designed with HTML and CSS to present my profile, technical skills, projects, resume, and contact details in a professional and user-friendly manner.
